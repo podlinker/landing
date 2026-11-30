@@ -8,6 +8,8 @@ Editeu el generador i regenereu les rutes `/ca/`, `/es/`, `/en/`, `robots.txt` i
 
 Per disseny, consulteu `DESIGN.md` per aquesta landing i [artwork/BRAND.md](https://github.com/podlinker/artwork/blob/main/BRAND.md) per als actius i criteris transversals. La direcció de marca és vigent des del 2026-11-17, però aquesta aprovació no modifica automàticament els tokens de la landing ni defineix el logotip mestre.
 
+En el text públic, presenta Podlinker i les funcionalitats verificades en present. No hi posis avisos de pilot, beta o staging: són termes interns. No anunciïs accés públic que no estigui habilitat.
+
 ## Mapa de fonts
 
 - [Project](https://github.com/podlinker/project) governa producte, decisions, login i [estat real](https://github.com/podlinker/project/blob/main/STATUS.md); el [tauler](https://github.com/orgs/podlinker/projects/2) ordena la feina. No feu de `PRODUCT.md` local una segona font de veritat.
