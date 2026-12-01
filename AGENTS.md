@@ -1,5 +1,7 @@
 # Instruccions per a agents — `podlinker/landing`
 
+La validació en preproducció no autoritza una publicació o un anunci comercial a la landing. No hi afegiu enllaços a staging ni substituïu la verificació del servei pel text comercial. Seguiu el [criteri de preproducció de Podlinker](https://github.com/podlinker/project/blob/main/AGENTS.md): els pendents comercials no són gates automàtiques de staging.
+
 ## Funció i funcionament
 
 Web públic de presentació, separat de l'app i de staging. La versió publicada és **HTML/CSS/JS estàtic** en català, castellà i anglès, generat per `scripts/build.py`; `assets/` conté estils, scripts, logo i imatges socials, i `.github/workflows/pages.yml` publica GitHub Pages des de `main`. Els fitxers Next.js antics continuen al repositori, però no formen part d'aquest desplegament. Llegiu `README.md` abans de canviar el flux de publicació.
