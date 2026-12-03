@@ -7,7 +7,6 @@
     }).observe(header);
   }
 
-  const current = document.documentElement.lang;
   const languages = [...document.querySelectorAll('[data-lang]')];
   const sections = [...document.querySelectorAll('main section[id]')];
   const destinations = languages.map(link => new URL(link.href));
@@ -54,8 +53,7 @@
 
   languages.forEach(link => {
     link.addEventListener('click', () => {
-      try { localStorage.setItem('podlinker-language', link.dataset.lang); } catch (_) { /* storage is optional */ }
+      try { localStorage.setItem('podlinker-language-choice', link.dataset.lang); } catch (_) { /* storage is optional */ }
     });
   });
-  try { if (!localStorage.getItem('podlinker-language')) localStorage.setItem('podlinker-language', current); } catch (_) { /* storage is optional */ }
 })();

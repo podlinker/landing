@@ -15,7 +15,7 @@ python3 scripts/build.py
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000/`. The root route chooses a previously selected language, then the browser language, then Catalan. Language links persist the choice locally. Each `/ca/`, `/es/` and `/en/` route has its own metadata and canonical URL. For visual changes, consult the approved shared direction in `podlinker/artwork/BRAND.md` and this repository's `DESIGN.md`.
+Open `http://localhost:8000/`. The root route chooses a previously selected language, then the browser language, then Catalan. Only the language selector saves a preference locally (`podlinker-language-choice`); browser detection and direct visits do not. The old key is ignored because it also stored inferred languages. Each `/ca/`, `/es/` and `/en/` route has its own metadata and canonical URL. For visual changes, consult the approved shared direction in `podlinker/artwork/BRAND.md` and this repository's `DESIGN.md`.
 
 Social preview images are committed as `assets/og-*.png`; `scripts/og.html?lang=ca|es|en` is their source. Regenerate all three at 1200×630 if the headline changes.
 
